@@ -1,5 +1,6 @@
 ## Quick Update 02/23/2022 ??? PST (v0.0.3 dev)
 - Added trigger-a and trigger-b to config.json
+- Fixed the resize to actually use the values from the config.json file...
 
 ## Quick Update 02/22/2022 10:05pm PST (v0.0.2 dev)
 - Added 'say' command
@@ -9,7 +10,7 @@
 - Added config.json
 - Added custom sizing for window using the 'config.json' file. This will allow you to set things up so you can make custom size windows
 - Added a feature for creating custom resolutions where you can view the required ocr boxes
-- Fixed a issue where whoami and whois were not taking in information from the commands.json
+- Fixed an issue where whoami and whois were not taking in information from the commands.json
 
 
 ## Quick Update 02/22/2022 5:10pm PST (v0.0.1 dev)
