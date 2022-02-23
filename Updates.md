@@ -1,4 +1,4 @@
-## Quick Update 02/23/2022 ??? PST (v0.0.3 dev)
+## Quick Update 02/23/2022 1:50pm PST (v0.0.3 dev)
 - Added trigger-a and trigger-b to config.json
 - Fixed the resize to actually use the values from the config.json file...
 
