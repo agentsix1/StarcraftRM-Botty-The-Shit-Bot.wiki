@@ -1,6 +1,7 @@
 ## Quick Update 02/22/2022 ??? PST (v0.0.2 dev)
 - Added 'say' command
 - Added 'sayme' command
+- Added a system to automatically resize the window to properly work with the program. (this will only resize when it is the wrong dimensions)
 
 
 ## Quick Update 02/22/2022 5:10pm PST (v0.0.1 dev)
