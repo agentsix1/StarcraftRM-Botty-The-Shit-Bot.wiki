@@ -2,3 +2,5 @@
 - Fixed null messages by players freezing the bot!  
 - Added a version number to the software - v0.0.1 dev
 - Added %VER% tag for commands
+- Changed 'test' command to 'Example'
+- Added printing the bot name and version upon booting the bot
