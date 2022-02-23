@@ -4,3 +4,5 @@
 - Game hoster
 - Game announcer
 - Trivia bot
+- Reading /me messages
+- Reading /whisper messages
