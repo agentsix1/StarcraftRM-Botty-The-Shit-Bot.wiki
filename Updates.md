@@ -1,3 +1,6 @@
+## Quick Update 02/23/2022 ??? PST (v0.0.4 dev)
+- Added tag '%ARGS_#%'. This will take in information from the user. (I will be adding a check for arguments required to run command)
+
 ## Quick Update 02/23/2022 1:50pm PST (v0.0.3 dev)
 - Added trigger-a and trigger-b to config.json
 - Fixed the resize to actually use the values from the config.json file...
